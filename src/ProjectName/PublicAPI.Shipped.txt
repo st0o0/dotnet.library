@@ -1,0 +1,4 @@
+#nullable enable
+ProjectName.Class1
+ProjectName.Class1.Class1(string! greeting) -> void
+ProjectName.Class1.Greet(string! name) -> string!
