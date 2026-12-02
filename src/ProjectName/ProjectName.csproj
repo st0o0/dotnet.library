@@ -4,8 +4,4 @@
     <IsPackable>true</IsPackable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <PackageReference Include="Terp" />
-  </ItemGroup>
-
 </Project>
